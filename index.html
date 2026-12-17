@@ -565,7 +565,7 @@ function startIntro(){
 $('start').addEventListener('click',()=>{au();
   if(touch){try{const d=document.documentElement;if(d.requestFullscreen)d.requestFullscreen().then(()=>screen.orientation&&screen.orientation.lock&&screen.orientation.lock('landscape').catch(()=>{})).catch(()=>{})}catch(e){}}
   reset();startIntro()});
-const PH=[['photos/1.jpg','總統冰讚讚'],['photos/2.jpg','不放過任何豆花'],['photos/3.jpg','瑞芳美食廣場'],['photos/4.jpg','好濕好濕'],['photos/5.jpg','志銘na'],['photos/6.jpg','hehehehe'],['photos/7.jpg','謝謝阿風保庇']];
+const PH=[['1.jpg','總統冰讚讚'],['2.jpg','不放過任何豆花'],['3.jpg','瑞芳美食廣場'],['4.jpg','好濕好濕'],['5.jpg','志銘na'],['6.jpg','hehehehe'],['7.jpg','謝謝阿風保庇']];
 let mi=-1,memTm=null,memT=null,preIm=[];
 function memMusic(){if(!AC||muted)return;musicStart();const A=[[523,659,784,988],[440,523,659,784],[349,440,523,659],[392,494,587,784]];let k=0,nx=AC.currentTime+.1;
   memT=setInterval(()=>{if(!MG)return;while(nx<AC.currentTime+.2){const ch=A[Math.floor(k/8)%4],w=Math.max(0,nx-AC.currentTime);tn(ch[[0,1,2,3,2,1,2,3][k%8]],.5,'triangle',.07,0,w,MG);if(k%8===0)tn(ch[0]/2,1.2,'triangle',.06,0,w,MG);k++;nx+=.26}},40)}
